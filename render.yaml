@@ -1,7 +1,7 @@
 # Render Blueprint. One process only: the store is a file held in memory.
 services:
   - type: web
-    name: holdline
+    name: holdline-guardian
     runtime: node
     plan: free # data is lost on restart or redeploy
     buildCommand: npm ci && npm run build

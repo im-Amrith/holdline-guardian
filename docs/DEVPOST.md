@@ -8,7 +8,7 @@
 
 **Built with:** Next.js, React, TypeScript, Tailwind CSS, Groq, gpt-oss-120b, Qwen, Whisper, Vitest, Render
 
-**Links:** https://holdline-btdf.onrender.com/demo and https://github.com/im-Amrith/holdline
+**Links:** https://holdline-btdf.onrender.com/demo and https://github.com/im-Amrith/holdline-guardian
 
 ---
 
