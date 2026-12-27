@@ -20,7 +20,7 @@ const STEPS = [
   { do: "On Asha's phone, send Rs 1,500 to R Kumar", done: "Rs 1,500 to R Kumar went straight through" },
   { do: "Open Call and play the sample scam call", done: "The scam call left a warning" },
   { do: "Hang up, then send Rs 1,500 to S Mehta", done: "The same amount was paused" },
-  { do: "On Asha's phone, answer the agent's question", done: "Asha said a caller told her to pay" },
+  { do: "On Asha's phone, answer the agent's question", done: "Asha answered the agent" },
   { do: "On Meera's phone, read the briefing and block it", done: "Meera decided, not the AI" },
 ];
 

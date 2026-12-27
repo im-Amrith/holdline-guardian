@@ -5,7 +5,7 @@ import type { Answer, Bi, QuestionId } from "./types";
 export const QUESTIONS: Record<QuestionId, { text: Bi; when: string; risky: "yes" | "no"; finding: Bi }> = {
   told_to_pay: {
     text: { en: "Did someone on a call or in a message tell you to make this payment?", hi: "क्या किसी ने फ़ोन या मैसेज पर आपसे यह पैसे भेजने को कहा?" },
-    when: "A warning is active, and this payment could have been dictated by the scammer. The best default.",
+    when: "Use this whenever a call or message warning is active, unless another question clearly fits better.",
     risky: "yes",
     finding: { en: "{sender} says someone told them to make this payment.", hi: "{sender} ने बताया कि किसी ने यह पैसे भेजने को कहा था।" },
   },
@@ -23,7 +23,7 @@ export const QUESTIONS: Record<QuestionId, { text: Bi; when: string; risky: "yes
   },
   asked_secret: {
     text: { en: "Did anyone ask you to keep this payment secret?", hi: "क्या किसी ने आपसे यह भुगतान छिपाकर रखने को कहा?" },
-    when: "The warning included secrecy, and the payment is large or unusual.",
+    when: "Only when the payment is several times the usual amount and the tricks used include secrecy.",
     risky: "yes",
     finding: { en: "{sender} says someone asked them to keep this secret.", hi: "{sender} ने बताया कि किसी ने इसे छिपाने को कहा था।" },
   },
