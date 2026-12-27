@@ -4,7 +4,7 @@
 
 ![A paused payment on Asha's phone, the Guardian Agent's log, and the briefing in Hindi on her daughter's phone](docs/img/agent.png)
 
-**[Try the live demo](https://holdline-guardian.onrender.com/demo)** (no login, press **Play the story**)
+**[Try the live demo](https://holdline-guardian.onrender.com/demo)** (no login, press **Play the story**) | **[Watch the video, 2:45](https://youtu.be/s_Sww0SS8p8)**
 
 The live copy is on Render's free plan, so the first visit after a quiet spell can be slow while it wakes up.
 
