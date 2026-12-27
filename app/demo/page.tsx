@@ -121,7 +121,7 @@ export default function DemoPage() {
   const link = held ? "Payment waiting for Meera" : step === 5 ? "Meera's answer sent back" : view?.activeWarningId ? "Warning shared, not the words" : "Linked and quiet";
 
   return (
-    <main className="room flex h-dvh flex-col overflow-hidden xl:grid xl:grid-cols-[auto_minmax(0,27rem)_auto] xl:items-center xl:justify-center xl:gap-10 xl:px-4">
+    <main className="room flex h-dvh flex-col overflow-clip xl:grid xl:grid-cols-[auto_minmax(0,27rem)_auto] xl:items-center xl:justify-center xl:gap-10 xl:px-4">
       <div className="relative z-10 order-1 flex flex-col gap-2 px-4 py-2 xl:order-2 xl:max-h-dvh xl:gap-5 xl:p-0">
         <div className="flex items-center justify-between gap-3">
           <Link href="/" className="rounded-lg py-1"><Logo /></Link>

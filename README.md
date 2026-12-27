@@ -4,7 +4,7 @@
 
 ![A paused payment on Asha's phone, the Guardian Agent's log, and the briefing in Hindi on her daughter's phone](docs/img/agent.png)
 
-**[Try the live demo](https://holdline-btdf.onrender.com/demo)** (no login, press **Play the story**) | **[Watch the video](https://youtu.be/i-LLeHVMWmY)**
+**[Try the live demo](https://holdline-guardian.onrender.com/demo)** (no login, press **Play the story**) | **[Watch the video](https://youtu.be/i-LLeHVMWmY)**
 
 The live copy is on Render's free plan, so the first visit after a quiet spell can be slow while it wakes up.
 
@@ -39,6 +39,8 @@ Run `npm run eval` to reproduce these. Every miss is in [evals/RESULTS.md](evals
 | ...and with the agent's question | 12 of 12 | 7 of 12 |
 
 The last row assumes people answer truthfully, so it is the best case. A coached person may not. It uses the agent's built-in steps, so it can be reproduced without a key.
+
+We also ran all 24 cases on the live site with real AI. The model handled every case with no errors, 12 of 12 scams and 7 of 12 genuine payments were paused, and no answer released a payment the rules had paused. See [evals/LIVE.md](evals/LIVE.md).
 
 Pausing 7 genuine payments is a real cost. Trusted payees are our first answer to it: after approving a payment, family can say not to pause that person again up to that amount.
 
@@ -99,6 +101,7 @@ It is a pause, not a lock. The sender can cancel, and can release a paused payme
 ## Limits
 
 - Nobody outside the project has tested it yet.
+- The agent's briefing is written by AI and can overstate a detail. The step log and reasons below it come from code.
 - It only screens payments in its own demo wallet. Real use would need a bank or UPI app to build it in.
 - A web page can't listen to a phone call directly. The call has to be on speaker near a device with Holdline open.
 - A scammer could coach someone to answer wrongly or to link a fake "family member". Once a guardian is linked, the protected person can't replace them.
