@@ -147,8 +147,10 @@ The call and the payment each look harmless alone. The useful signal is the link
 
 Holdline is a new project, started on December 26, 2026. The Guardian Agent, the warning that follows a payment, the linked phones, the payment flow, Hindi, screenshot reading, "I already paid" help, trusted payees, the server, every screen and the payment tests were all built for it.
 
-It reuses some older code of mine, from before December 5: the scam detection rules, call analysis, redaction and message-check prompt, lightly adapted from my project SecondLook. The idea of holding a payment for a relative, the starting point for the risk formula and the first 16 scam rules came from my project Shield. The 84 labelled test messages came from both.
+It reuses some of Amrithesh's older code, from before December 5: the scam detection rules, call analysis, redaction and message-check prompt, lightly adapted from his project SecondLook. The idea of holding a payment for a relative, the starting point for the risk formula and the first 16 scam rules came from his project Shield. The 84 labelled test messages came from both.
 
 ## AI tools used, and who did what
 
-I came up with the project, wrote the brief, managed the work and did the testing. Claude, through Claude Code, wrote most of the code, the Hindi, the tests and the documentation. The voices in the video are computer-generated. The video shows the real app with AI answers recorded earlier from the live site.
+Amrithesh S Menon came up with the project, wrote the brief, managed the work and tested the app. Yajushi Vudatha helped plan the project, shape its features, test the app and evaluate the results.
+
+Claude, through Claude Code, wrote most of the code, the Hindi, the tests and the documentation. The voices in the video are computer-generated. The video shows the real app with AI answers recorded earlier from the live site.

@@ -135,14 +135,16 @@ Built with Next.js, React, TypeScript, Tailwind CSS, Vitest and Groq (gpt-oss-12
 
 Holdline itself was started on December 26, 2026. **New work:** warnings that follow the person into a payment, the fading and before/after risk, the Guardian Agent, one-question checks, Hindi and read aloud, screenshot reading, "I already paid" help, trusted payees, two linked phones, the payment flow, the server, every screen and the payment tests.
 
-**Older work, from my own earlier projects:**
+**Older work, from Amrithesh's own earlier projects:**
 
 - From [SecondLook](https://github.com/im-Amrith/secondlook) (November 2026): the scam detection code in `lib/detect` (rules, call analysis, yes/no questions, redaction, the message-check prompt and score merging), lightly adapted, and 32 labelled test messages.
 - From [Shield](https://github.com/im-Amrith/shield-paypal-ai) (November 2026): the idea of holding a payment for a relative, the starting point for the risk formula, the first 16 scam rules and 52 labelled test messages.
 
 ## Who did what
 
-I came up with the project, wrote the brief, managed the work and did the testing. Claude, through Claude Code, wrote most of the code, the Hindi, the tests and this documentation. The video's narration is computer-generated.
+**Amrithesh S Menon** came up with the project, wrote the brief, managed the work and tested the app. **Yajushi Vudatha** helped plan the project, shape its features, test the app and evaluate the results.
+
+Claude, through Claude Code, wrote most of the code, the Hindi, the tests and this documentation. The video's narration is computer-generated.
 
 ## License
 
